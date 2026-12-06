@@ -37,22 +37,65 @@ The following table compares the performance of Multinomial Naive Bayes and Logi
 
 Overall, Multinomial Naive Bayes performed better than Logistic Regression on this dataset and train-test split.
 
-### Overall Model Performance
-
-![Overall Model Performance Comparison](model_performance_comparison.png)
-
 
 
 Confusion Matrix Comparison
 
 
 
-Classification Error Comparison
+## Classification Error Comparison
+
+The following table compares the two models based on their incorrect predictions.
+
+| Model | False Positives | False Negatives |
+|---|---:|---:|
+| Multinomial Naive Bayes | 5 | 14 |
+| Logistic Regression | 6 | 20 |
+
+### Observations
+
+- Multinomial Naive Bayes produced fewer false positives and false negatives.
+- Logistic Regression missed 20 actual spam messages, compared to 14 for Naive Bayes.
+- Both models had more false negatives than false positives, indicating that identifying conversational or less obvious spam messages was a challenge.
 
 
 
-Error Analysis
+## Error Analysis
+
+Further analysis was performed on the misclassified messages, particularly the false negatives produced by Multinomial Naive Bayes.
+
+### Observations
+
+- Naive Bayes incorrectly classified 14 actual spam messages as ham.
+- Some of these messages contained conversational and personal language, making them resemble legitimate SMS messages.
+- Comparing the most frequent words in correctly classified spam messages (112 true positives) with the misclassified spam messages (14 false negatives) revealed differences in their vocabulary.
+- Some words in the false negatives were less common among the correctly classified spam messages.
+
+This suggests that the vocabulary patterns learned during training may have contributed to the misclassification of conversational spam. However, this was an observation rather than a proven cause.
+
+The analysis highlighted a limitation of the Bag-of-Words approach: individual word frequencies do not capture the full context or intent of a message.
 
 
 
-Final Conclusion
+## Final Conclusion
+
+This project explored SMS spam classification using two supervised machine learning algorithms: Multinomial Naive Bayes and Logistic Regression.
+
+Both models achieved strong classification performance, with testing accuracies above 97%.
+
+However, Multinomial Naive Bayes outperformed Logistic Regression across all four testing evaluation metrics:
+
+- Testing Accuracy: 98.15%
+- Precision: 95.73%
+- Recall: 88.89%
+- F1-score: 92.18%
+
+Naive Bayes also produced fewer false positives and false negatives compared to Logistic Regression.
+
+The results suggest that Multinomial Naive Bayes was the better-performing model for this particular dataset and train-test split.
+
+Through error analysis, it was also observed that conversational spam messages could be difficult to distinguish from legitimate messages using word-frequency features alone.
+
+Overall, this project provided practical experience with data cleaning, exploratory analysis, text preprocessing, feature extraction using CountVectorizer, supervised model training, evaluation metrics, and model comparison.
+
+It also highlighted the importance of looking beyond accuracy when evaluating classification models, particularly when working with imbalanced datasets.
