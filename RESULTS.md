@@ -37,6 +37,10 @@ The following table compares the performance of Multinomial Naive Bayes and Logi
 
 Overall, Multinomial Naive Bayes performed better than Logistic Regression on this dataset and train-test split.
 
+### Overall Model Performance
+
+![Overall Model Performance Comparison](model_performance_comparison.png)
+
 
 
 Confusion Matrix Comparison
