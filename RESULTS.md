@@ -39,7 +39,9 @@ Overall, Multinomial Naive Bayes performed better than Logistic Regression on th
 
 ![Overall Model Performance](model_performance_comparison.png)
 
-Confusion Matrix Comparison
+## Confusion Matrix Comparison
+
+The following heatmaps compare the classification performance of Multinomial Naive Bayes and Logistic Regression.
 
 ![Confusion Matrix Comparison](confusion_matrix_comparison.png)
 
