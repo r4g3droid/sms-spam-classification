@@ -37,11 +37,11 @@ The following table compares the performance of Multinomial Naive Bayes and Logi
 
 Overall, Multinomial Naive Bayes performed better than Logistic Regression on this dataset and train-test split.
 
-
+![Overall Model Performance](model_performance_comparison.png)
 
 Confusion Matrix Comparison
 
-
+![Confusion Matrix Comparison](confusion_matrix_comparison.png)
 
 ## Classification Error Comparison
 
@@ -58,7 +58,7 @@ The following table compares the two models based on their incorrect predictions
 - Logistic Regression missed 20 actual spam messages, compared to 14 for Naive Bayes.
 - Both models had more false negatives than false positives, indicating that identifying conversational or less obvious spam messages was a challenge.
 
-
+![Classification Error Comparison](classification_error_comparison.png)
 
 ## Error Analysis
 
