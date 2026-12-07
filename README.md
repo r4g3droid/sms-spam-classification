@@ -43,3 +43,8 @@ The dataset contains SMS messages labeled as either ham or spam and serves as th
 ## Project Goal
 
 Compare Multinomial Naive Bayes and Logistic Regression using the same dataset, preprocessing approach, and train-test split to determine which model performs better for SMS spam classification.
+
+## Project Documentation
+
+- [Detailed Results and Model Comparison](RESULTS.md)
+- [Jupyter Notebook](notebooks/sms_spam_classification.ipynb)
