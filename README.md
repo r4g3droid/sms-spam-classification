@@ -47,4 +47,4 @@ Compare Multinomial Naive Bayes and Logistic Regression using the same dataset, 
 ## Project Documentation
 
 - [Detailed Results and Model Comparison](RESULTS.md)
-- [Jupyter Notebook](notebooks/sms_spam_classification.ipynb)
+- [Jupyter Notebook](sms_spam_classification.ipynb)
